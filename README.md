@@ -29,7 +29,7 @@ Batasan: data hanya tersimpan di memori, jadi semua tugas hilang saat aplikasi d
 |---|---|---|
 | ![Halaman daftar](screenshot/daftar.png) | ![Halaman form](screenshot/form.png) | ![Halaman statistik](screenshot/statistik.png) |
 
-## Letak State dan Alasannya
+## Peta State pada Aplikasi
 
 Diagram berikut menunjukkan posisi setiap state di pohon widget. Warna hijau adalah state bersama dan warna kuning adalah state lokal.
 
