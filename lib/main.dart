@@ -50,6 +50,7 @@ class PlannerApp extends StatelessWidget {
     return ChangeNotifierProvider(
       create: (_) => PengelolaTugas(),
       child: MaterialApp.router(
+        debugShowCheckedModeBanner: false,   // <- baris baru
         title: 'Planner Tugas Kuliah',
         theme: ThemeData(
           colorScheme: ColorScheme.fromSeed(seedColor: Colors.indigo),
