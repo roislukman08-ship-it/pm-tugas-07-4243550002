@@ -98,7 +98,7 @@ screenshot/                      tangkapan layar tiga halaman
 
 ## Pernyataan Penggunaan AI
 
-Dalam mengerjakan tugas ini saya dibantu Claude untuk membaca spesifikasi modul, merancang struktur file, menulis kode awal, dan menyusun draf README. Aplikasi saya jalankan sendiri di browser Edge dengan tampilan ponsel, lalu saya ambil tangkapan layarnya. Saya juga menjalankan `flutter analyze` dan `flutter test`; saat tes sempat gagal, saya mengirim pesan errornya ke Claude lalu menerapkan perbaikannya. Pembuatan commit dan push ke GitHub saya lakukan sendiri.
+Dalam tugas ini saya memakai Claude untuk membantu membaca modul, merancang pembagian state bersama dan lokal, menulis kode awal untuk `PengelolaTugas`, tiga halaman, dan unit test, serta menyusun draf README. Di komputer saya sendiri, saya membuat proyek Flutter dan repositori GitHub, menempelkan kode ke setiap file, lalu menjalankan aplikasinya di Edge dengan tampilan ponsel untuk mencoba menambah tugas, mencentang tugas selesai, dan melihat statistik. Ketika `flutter test` gagal karena file `PengelolaTugas` salah nama dan file tesnya kosong, saya mengirim pesan errornya ke Claude, lalu memperbaikinya sampai `flutter analyze` bersih dan semua tes lulus. Tangkapan layar tiga halaman, penyesuaian README, serta commit bertahap dan push ke GitHub juga saya kerjakan sendiri.
 
 ## Cara Menjalankan
 
